@@ -191,8 +191,4 @@ Then open `http://127.0.0.1:8050` in a browser.
 - Improve pipeline monitoring and failure notifications.
 - Expand analytics to support demand forecasting and inventory planning.
 
-## Author
-
-**Joshua Zacharias** — B.S. Data Science, University of Illinois Chicago
-
 [GitHub Profile](https://github.com/jzach-rgb)
