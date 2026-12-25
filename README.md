@@ -85,9 +85,7 @@ Five key performance indicators (KPIs) summarize performance over the selected p
 
 Each KPI is compared with the preceding period of the same length, where a comparable value exists.
 
-<!-- Add screenshot here.
-![Sales overview and date filters](screenshots/sales-overview.png)
--->
+<img width="1845" height="940" alt="KPISS" src="https://github.com/user-attachments/assets/bc1c719b-707a-4a08-b9e5-4a0e6926d189" />
 
 ### When Customers Buy
 
@@ -95,9 +93,7 @@ Sales over time, average activity by hour, and average activity by weekday help 
 
 These visualizations can help inform staffing and preparation decisions.
 
-<!-- Add screenshot here.
-![Sales trends and ordering patterns](screenshots/sales-trends.png)
--->
+<img width="1855" height="932" alt="SalesSS" src="https://github.com/user-attachments/assets/b3a4ea62-8c89-48dd-9c62-95b68d7670bd" />
 
 ### What Customers Order
 
@@ -105,9 +101,7 @@ The dashboard ranks products and categories by the selected sales measure, ident
 
 These charts provide insight into product popularity and purchasing patterns beyond individual sales totals.
 
-<!-- Add screenshot here.
-![Product popularity and item combinations](screenshots/product-analysis.png)
--->
+<img width="1837" height="886" alt="OrderSS" src="https://github.com/user-attachments/assets/011379db-dbaa-4176-a67e-eca6b6e11e20" />
 
 ### How Customers Customize Their Drinks
 
@@ -115,9 +109,10 @@ Additional visualizations break down modifiers, syrup popularity, and milk prefe
 
 This can be used to compare seasonal flavor performance and inform future menu decisions.
 
-<!-- Add screenshot here.
-![Drink customization and cumulative syrup sales](screenshots/customization.png)
--->
+<img width="1830" height="892" alt="CustomizeSS" src="https://github.com/user-attachments/assets/94f938fb-6d42-4bdd-ae3a-eb6863928953" />
+
+<img width="1832" height="891" alt="SyrupsSS" src="https://github.com/user-attachments/assets/42659e10-76ec-49e8-bace-24f5fbb9f41a" />
+
 
 The dashboard reads from MySQL and caches data for up to ten minutes before reloading on a subsequent request. It reflects periodically ingested sales data rather than a continuous real-time stream.
 
